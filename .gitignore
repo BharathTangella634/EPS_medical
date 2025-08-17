@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large datasets and models
+*.csv
+*.tsv
+*.json
+*.xlsx
+*.h5
+*.ckpt
+*.pt
+*.pth
+*.npz
+*.npy
+*.zip
+*.tar
+*.tar.gz
+
+# Logs and cache
+*.log
+*.out
+*.err
+.cache/
+logs/
+wandb/
+tensorboard/
+
+Atlas_dataset/
+Atlas_dataset(tumour_seg)/
+checkpoints_onewayFPN_CBAM/
+checkpoints_onewayFPN_CUTSPLICE/
+checkpoints_onewayFPN_ECA/
+checkpoints_onewayFPN_FA/
+checkpoints_onewayFPN_WA/
+checkpoints_twowayFPN_atlasIRCAD/
+checkpoints_twowayFPN_WA_IRCAD/
+Liver_dataset/
+flash-attention/
+
+
+
+
+
